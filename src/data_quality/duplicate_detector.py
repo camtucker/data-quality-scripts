@@ -43,7 +43,7 @@ def check_duplicates(
                 {
                     'columns': subset_columns,
                     'count': count,
-                    'values': dict(zip(subset_columns, index))
+                    'values': dict(zip(subset_columns, (index,) if len(subset_columns) == 1 else index))
                 }
                 for index, count in grouped.items()
             ]
